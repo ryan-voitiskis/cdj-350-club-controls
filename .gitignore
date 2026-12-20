@@ -1,0 +1,14 @@
+# Keep firmware, unpacked images and local test runs private.
+/build/
+/original/
+*.[Uu][Pp][Dd]
+*.bin
+*.img
+*.zip
+*.tar*
+*.log
+*.pcap*
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/

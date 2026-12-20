@@ -1,0 +1,8 @@
+@file,1,Deck 2 Club Controls
+Parameter1Left_HotCue,CallPrev,Button,,902E,912E,,,,,,,,,Memory Cue Call Previous
+Parameter1Right_HotCue,CallNext,Button,,9026,9126,,,,,,,,,Memory Cue Call Next
+BeatLoop4,BeatLoop4,Button,,9040,9140,,,,,,,,Fast,4 beat loop
+BeatLoop8,BeatLoop8,Button,,9041,9141,,,,,,,,Fast,8 beat loop
+LoopHalf,LoopHalf,Button,,9042,9142,,,,,,,,Fast,Halve loop
+LoopDouble,LoopDouble,Button,,9043,9143,,,,,,,,Fast,Double loop
+GetLoopActive,LoopState,Indicator,,,,,,,9F04,9F05,,,RO;Priority=100,Loop feedback
